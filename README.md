@@ -5,14 +5,23 @@ End-to-end PySpark ETL pipeline processing NYC Yellow Taxi trip data.
 ## Architecture
 
 NYC TLC Public Data (Parquet)
+
 ↓ requests download
+
 data/raw/yellow_tripdata_2024-01.parquet
+
 ↓ PySpark cleaning + enrichment
+
 Clean trips + window function analytics
+
 ↓ partitioned Parquet write
+
 output/trips/pickup_year=2024/pickup_month=1/
+
 output/summary/
+
 ↓ Airflow DAG orchestration
+
 Scheduled daily at 2am
 
 ## Tech Stack
